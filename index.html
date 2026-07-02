@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Minimal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo">Pixi.</a>
+            <ul class="nav-links">
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Hero / Inicio -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hola, soy Pixi.</h1>
+                <p class="subtitle">Diseñador & Desarrollador Frontend enfocado en crear experiencias digitales limpias y funcionales.</p>
+                <a href="#contacto" class="btn">Hablemos</a>
+            </div>
+        </section>
+
+        <!-- Sección Proyectos -->
+        <section id="proyectos" class="projects-section">
+            <h2>Proyectos Seleccionados</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <span class="project-num">01</span>
+                    <h3>E-Commerce Concept</h3>
+                    <p>Diseño de interfaz y desarrollo de una tienda en línea minimalista.</p>
+                </div>
+                <div class="project-card">
+                    <span class="project-num">02</span>
+                    <h3>Aplicación del Clima</h3>
+                    <p>Una app minimalista que consume una API meteorológica global.</p>
+                </div>
+                <div class="project-card">
+                    <span class="project-num">03</span>
+                    <h3>Brand Identity</h3>
+                    <p>Rediseño de marca y manual de estilo para una startup tecnológica.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="contact-section">
+            <h2>Contacto</h2>
+            <p>¿Tienes un proyecto en mente? Escríbeme.</p>
+            
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                    <span class="error-message" id="error-nombre"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com">
+                    <span class="error-message" id="error-email"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                    <span class="error-message" id="error-mensaje"></span>
+                </div>
+                
+                <button type="submit" class="btn">Enviar Mensaje</button>
+                <div id="success-message" class="success-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Pixi. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="validar.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+generame una landing page sobre portafolio de personal que tenga un index.html, style.css, validar.js, que sea minimalista
